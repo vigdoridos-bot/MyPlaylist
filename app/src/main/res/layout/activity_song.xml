@@ -18,6 +18,18 @@
         android:id="@+id/tvSongArtist"
         android:textSize="28sp"
         />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvSongGenre"
+        android:textSize="18sp"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvSongDuration"
+        android:textSize="18sp"
+        />
 
     <Button
         android:layout_width="match_parent"

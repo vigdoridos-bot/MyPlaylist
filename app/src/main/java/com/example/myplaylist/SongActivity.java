@@ -26,6 +26,11 @@ public class SongActivity extends AppCompatActivity {
         TextView tvSongTitle = findViewById(R.id.tvSongTitle);
         TextView tvSongArtist = findViewById(R.id.tvSongArtist);
         Button btnBack = findViewById(R.id.btnBack);
+        TextView tvSongGenre = findViewById(R.id.tvSongGenre);
+        TextView tvSongDuration = findViewById(R.id.tvSongDuration);
+
+        tvSongGenre.setText("Genre: " + getIntent().getStringExtra("genre"));
+        tvSongDuration.setText("Length: " + getIntent().getStringExtra("duration"));
 
         tvSongTitle.setText(getIntent().getStringExtra("title"));
         tvSongArtist.setText(getIntent().getStringExtra("artist"));

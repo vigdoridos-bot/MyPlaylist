@@ -15,13 +15,17 @@
     android:gravity="center"
     android:textSize="28sp"
     />
-    <Button
+
+    <ListView
+        android:id="@+id/lvSongs"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+    <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:id="@+id/btnOpen"
-        android:text="שיר לדוגמה"
-        android:textSize="28sp"
-        android:gravity="center"
+        android:textSize="20sp"
+        android:id="@+id/tvSummary"
         />
 
 </LinearLayout>
